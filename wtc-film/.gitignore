@@ -1,0 +1,5 @@
+# third-party photos/logos pulled from the church website, and large renders, stay out of git
+assets/
+out/
+cache/
+__pycache__/
