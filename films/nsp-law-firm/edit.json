@@ -1,0 +1,130 @@
+[
+ {
+  "frame": 0,
+  "kind": "effect",
+  "label": "Red and gold strokes draw in",
+  "line": "Tantangan hukum?",
+  "role": "hook",
+  "readable": 30,
+  "read_until": 118,
+  "sample": 60
+ },
+ {
+  "frame": 120,
+  "kind": "copy",
+  "label": "Second line",
+  "line": "Hadapi dengan percaya diri.",
+  "role": "promise",
+  "readable": 136,
+  "read_until": 204,
+  "sample": 170
+ },
+ {
+  "frame": 196,
+  "kind": "effect",
+  "label": "Red stroke floods the frame",
+  "sample": 215
+ },
+ {
+  "frame": 231,
+  "kind": "brand",
+  "label": "Flood collapses into the N; NSP mark",
+  "line": "Solusi Hukum Terbaik untuk Masa Depan Anda",
+  "role": "brand",
+  "readable": 354,
+  "read_until": 436,
+  "sample": 400
+ },
+ {
+  "frame": 452,
+  "kind": "copy",
+  "label": "Who the firm serves, word in the red slash",
+  "line": "Mitra hukum yang dapat diandalkan bagi individu, perusahaan, organisasi",
+  "role": "audience",
+  "readable": 492,
+  "read_until": 660,
+  "sample": 560,
+  "carry": "the N's slash becomes the highlight"
+ },
+ {
+  "frame": 674,
+  "kind": "product",
+  "label": "Service 1: Hukum Korporasi dan Bisnis",
+  "feature": "Hukum Korporasi dan Bisnis",
+  "line": "Hukum Korporasi dan Bisnis",
+  "role": "service",
+  "readable": 684,
+  "read_until": 766,
+  "sample": 734
+ },
+ {
+  "frame": 785,
+  "kind": "product",
+  "label": "Service 2: Kepailitan dan Restrukturisasi",
+  "feature": "Kepailitan dan Restrukturisasi",
+  "line": "Kepailitan dan Restrukturisasi",
+  "role": "service",
+  "readable": 795,
+  "read_until": 877,
+  "sample": 845
+ },
+ {
+  "frame": 895,
+  "kind": "product",
+  "label": "Service 3: Hukum Perdata",
+  "feature": "Hukum Perdata",
+  "line": "Hukum Perdata",
+  "role": "service",
+  "readable": 905,
+  "read_until": 987,
+  "sample": 955
+ },
+ {
+  "frame": 1006,
+  "kind": "product",
+  "label": "Service 4: Hukum Pidana",
+  "feature": "Hukum Pidana",
+  "line": "Hukum Pidana",
+  "role": "service",
+  "readable": 1016,
+  "read_until": 1098,
+  "sample": 1066
+ },
+ {
+  "frame": 1117,
+  "kind": "product",
+  "label": "Service 5: Konsultasi Hukum",
+  "feature": "Konsultasi Hukum",
+  "line": "Konsultasi Hukum",
+  "role": "service",
+  "readable": 1127,
+  "read_until": 1209,
+  "sample": 1177
+ },
+ {
+  "frame": 1228,
+  "kind": "context",
+  "label": "Founder portrait",
+  "line": "Dipimpin oleh Nikodemus Silaban",
+  "role": "credibility",
+  "readable": 1248,
+  "read_until": 1324,
+  "sample": 1288
+ },
+ {
+  "frame": 1338,
+  "kind": "action",
+  "label": "Free consultation and contacts",
+  "line": "Konsultasi awal tanpa biaya.",
+  "role": "call to action",
+  "readable": 1350,
+  "read_until": 1800,
+  "sample": 1500
+ },
+ {
+  "frame": 1560,
+  "kind": "brand",
+  "label": "Mark returns on the last downbeat",
+  "sample": 1700
+ }
+]
