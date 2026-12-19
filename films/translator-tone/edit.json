@@ -1,0 +1,100 @@
+[
+ {
+  "frame": 0,
+  "kind": "product",
+  "label": "The formal German translation streams in",
+  "line": "One invitation.",
+  "role": "promise",
+  "readable": 14,
+  "read_until": 150,
+  "sample": 60
+ },
+ {
+  "frame": 157,
+  "kind": "action",
+  "label": "Formal words get navy underlines",
+  "feature": "Tone marks",
+  "line": "Formal for a new client.",
+  "role": "context",
+  "readable": 166,
+  "read_until": 352,
+  "sample": 280
+ },
+ {
+  "frame": 318,
+  "kind": "action",
+  "label": "Pointer switches the recipient to Jonas",
+  "feature": "Recipient",
+  "line": "Now write to a friend.",
+  "role": "turn",
+  "readable": 372,
+  "read_until": 476,
+  "sample": 440
+ },
+ {
+  "frame": 469,
+  "kind": "effect",
+  "label": "Zoom into the question",
+  "sample": 540,
+  "carry": "the question line, Haben Sie am Freitag Zeit?"
+ },
+ {
+  "frame": 582,
+  "kind": "result",
+  "label": "Haben Sie becomes Hast du while 'am Freitag Zeit?' holds",
+  "feature": "Tone",
+  "readable": 594,
+  "sample": 610
+ },
+ {
+  "frame": 640,
+  "kind": "result",
+  "label": "The whole message retypes in a friendly register",
+  "sample": 670
+ },
+ {
+  "frame": 688,
+  "kind": "copy",
+  "label": "Plan words highlighted on both sides",
+  "line": "The tone changes. The plan stays.",
+  "role": "proof",
+  "readable": 698,
+  "read_until": 836,
+  "sample": 705,
+  "carry": "the friendly message holds its position across the cut to the cards"
+ },
+ {
+  "frame": 723,
+  "kind": "result",
+  "label": "Formal and friendly versions side by side",
+  "feature": "Compare",
+  "sample": 790
+ },
+ {
+  "frame": 826,
+  "kind": "action",
+  "label": "Send turns the message into a chat bubble",
+  "feature": "Send",
+  "sample": 900,
+  "line": "Sounds like you, in German.",
+  "role": "payoff",
+  "readable": 896,
+  "read_until": 986
+ },
+ {
+  "frame": 929,
+  "kind": "result",
+  "label": "Jonas replies; the reply is translated back",
+  "sample": 965
+ },
+ {
+  "frame": 1032,
+  "kind": "brand",
+  "label": "Mark locks on the final chord",
+  "line": "Translate for the person.",
+  "role": "sign-off",
+  "readable": 1060,
+  "read_until": 1200,
+  "sample": 1150
+ }
+]
